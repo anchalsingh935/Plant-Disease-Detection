@@ -138,7 +138,7 @@ if uploaded_file is not None:
 
         st.subheader("Grad-CAM Visualization")
 
-        fig, ax = plt.subplots(figsize=(4, 3), dpi=100)
+        fig, ax = plt.subplots(figsize=(3, 2), dpi=100)
 
         ax.imshow(img_array.astype("uint8"))
         ax.imshow(heatmap_resized, cmap="jet", alpha=0.4)
