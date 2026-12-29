@@ -136,20 +136,20 @@ if uploaded_file is not None:
         st.write("**Predicted Disease:**", predicted_class)
         st.metric("Confidence", f"{confidence:.2f}%")
 
-st.subheader("Grad-CAM Visualization")
+        st.subheader("Grad-CAM Visualization")
 
-fig, ax = plt.subplots(figsize=(4, 3), dpi=100)
+        fig, ax = plt.subplots(figsize=(4, 3), dpi=100)
 
-ax.imshow(img_array.astype("uint8"))
-ax.imshow(heatmap_resized, cmap="jet", alpha=0.4)
+        ax.imshow(img_array.astype("uint8"))
+        ax.imshow(heatmap_resized, cmap="jet", alpha=0.4)
 
-ax.axis("off")
+        ax.axis("off")
 
-plt.tight_layout(pad=0)
+        plt.tight_layout(pad=0)
 
-st.pyplot(fig, use_container_width=False)
+        st.pyplot(fig, use_container_width=False)
 
-plt.close(fig)
+        plt.close(fig)
 
         st.subheader("Plant Care Recommendation")
         st.info(get_recommendation(predicted_class))
